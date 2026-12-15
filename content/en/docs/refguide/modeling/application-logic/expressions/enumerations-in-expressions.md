@@ -84,7 +84,7 @@ The output is described in the table below:
 
 | Value                                                        | Type   |
 | ------------------------------------------------------------ | ------ |
-| The key (name) of the enumeration value in the current language. | String |
+| The key (name) of the enumeration value. | String |
 
 {{< /expandable-table >}}
 
